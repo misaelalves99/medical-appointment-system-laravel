@@ -1,0 +1,154 @@
+/* resources/css/patients/index.css */
+
+.container {
+  max-width: 1000px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  color: #2c3e50;
+}
+
+.container h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  text-align: center;
+  color: #1f2937;
+  margin-bottom: 1.5rem;
+}
+
+.actionsContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.createButton {
+  background-color: #2563eb;
+  color: #ffffff;
+  padding: 0.6rem 1.4rem;
+  border-radius: 8px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s ease-in-out, transform 0.1s ease;
+}
+
+.createButton:hover {
+  background-color: #1d4ed8;
+  transform: translateY(-2px);
+}
+
+.searchInput {
+  width: 100%;
+  max-width: 300px;
+  padding: 0.4rem 0.65rem;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.searchInput:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.2);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #f9fafb;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.03);
+}
+
+.table th,
+.table td {
+  padding: 0.75rem 1rem;
+  text-align: left;
+}
+
+.table th {
+  background-color: #f3f4f6;
+  font-weight: 600;
+  color: #374151;
+}
+
+.table tr:nth-child(even) {
+  background-color: #ffffff;
+}
+
+.table tr:nth-child(odd) {
+  background-color: #f9fafb;
+}
+
+.actionsColumn {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.detailsButton,
+.editButton,
+.deleteButton {
+  padding: 0.4rem 0.8rem;
+  font-size: 0.85rem;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.2s ease-in-out;
+}
+
+.detailsButton {
+  background-color: #3b82f6;
+  color: #fff;
+}
+.detailsButton:hover { background-color: #2563eb; }
+
+.editButton {
+  background-color: #f59e0b;
+  color: #fff;
+}
+.editButton:hover { background-color: #d97706; }
+
+.deleteButton {
+  background-color: #ef4444;
+  color: #fff;
+}
+.deleteButton:hover { background-color: #dc2626; }
+
+.table td[colspan="5"] {
+  text-align: center;
+  padding: 1rem;
+  color: #6b7280;
+  font-style: italic;
+}
+
+@media (max-width: 1024px) {
+  .table th,
+  .table td { padding: 0.6rem 0.75rem; }
+  .detailsButton,
+  .editButton,
+  .deleteButton { font-size: 0.8rem; padding: 0.3rem 0.6rem; }
+}
+
+@media (max-width: 768px) {
+  .actionsContainer { align-items: stretch; }
+  .actionsColumn { flex-wrap: wrap; }
+  .searchInput { width: 100%; }
+  .detailsButton,
+  .editButton,
+  .deleteButton { width: 100%; margin-bottom: 0.25rem; }
+}
+
+@media (max-width: 480px) {
+  .table th,
+  .table td { font-size: 0.8rem; padding: 0.5rem; }
+  .actionsColumn { flex-direction: column; gap: 0.25rem; }
+}

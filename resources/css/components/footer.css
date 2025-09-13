@@ -1,0 +1,12 @@
+/* resources/css/components/footer.css */
+
+.footer {
+  background-color: #007bff;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  width: 100%;
+  font-weight: 500;
+  box-shadow: 0 -2px 5px rgba(0,0,0,0.1);
+  margin-top: 2rem;
+}
